@@ -1247,7 +1247,7 @@
     <canvas class="ascii-bg" aria-hidden="true"></canvas>
     <div class="chrome-min">
       <div class="l">Powerlaw.AI · Product Brief 26-05</div>
-      <div class="r">SS · 26.05.12 · 01 / 10</div>
+      <div class="r">SS · 26.05.12 · 01 / 22</div>
     </div>
 
     <div style="flex:1;padding:0;display:grid;grid-template-rows:auto 1fr auto;gap:2.6vh">
@@ -1274,7 +1274,7 @@
       <div class="half" style="padding:5.6vh 3.6vw 4.4vh;justify-content:space-between">
         <div class="chrome-min" style="margin-bottom:0">
           <div class="l">Statement · 02</div>
-          <div class="r">02 / 10</div>
+          <div class="r">02 / 22</div>
         </div>
 
         <div data-anim="manifesto" style="display:flex;flex-direction:column;gap:2vh">
@@ -1309,7 +1309,7 @@
   <div class="canvas-card">
     <div class="chrome-min">
       <div class="l">Section · Before / After</div>
-      <div class="r">03 / 10</div>
+      <div class="r">03 / 22</div>
     </div>
 
     <div style="flex:1;padding:0;display:grid;grid-template-rows:auto 1fr;gap:5vh">
@@ -1360,7 +1360,7 @@
   <div class="canvas-card">
     <div class="chrome-min">
       <div class="l">Section · Why Now</div>
-      <div class="r">04 / 10</div>
+      <div class="r">04 / 22</div>
     </div>
 
     <div style="flex:1;padding:0;display:grid;grid-template-rows:auto 1fr;gap:5vh">
@@ -1398,7 +1398,7 @@
   <div class="canvas-card">
     <div class="chrome-min">
       <div class="l">Section · System Architecture</div>
-      <div class="r">05 / 10</div>
+      <div class="r">05 / 22</div>
     </div>
 
     <div style="flex:1;padding:0;display:grid;grid-template-columns:5fr 7fr;gap:4vw;align-items:start">
@@ -1455,7 +1455,7 @@
   <div class="canvas-card">
     <div class="chrome-min">
       <div class="l">Section · Capabilities</div>
-      <div class="r">06 / 10</div>
+      <div class="r">06 / 22</div>
     </div>
 
     <div style="flex:1;padding:0;display:grid;grid-template-rows:auto 1fr;gap:6vh">
@@ -1506,41 +1506,550 @@
   </div>
 </section>
 
-<!-- ============ P7 · S19 Four Cards · 四大应用场景 ============ -->
-<section class="slide light" data-animate="four-cards" data-layout="S19">
+<!-- ============ P7 · S11 Horizontal Timeline · 6 大模块流水线 ============ -->
+<section class="slide light" data-animate="timeline-walk" data-layout="S11">
   <div class="canvas-card">
     <div class="chrome-min">
-      <div class="l">Section · Use Cases</div>
-      <div class="r">07 / 10</div>
+      <div class="l">Section · Module Pipeline</div>
+      <div class="r">07 / 22</div>
     </div>
 
-    <div style="flex:1;padding:0;display:grid;grid-template-rows:auto 1fr;gap:5vh">
+    <div style="flex:1;padding:0;display:grid;grid-template-rows:auto 1fr;gap:6vh">
       <div data-anim="head" style="display:flex;flex-direction:column;gap:1.4vh">
-        <div style="width:80px;height:2px;background:var(--accent);margin-bottom:1.2vh"></div>
-        <div class="t-meta">Field of Application · 合同全生命周期四大场景</div>
-        <h2 style="font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:min(5.8vw,10.2vh);line-height:.96;letter-spacing:-.03em">四个<span style="font-style:italic">主战场</span></h2>
+        <div class="t-meta">Contract Lifecycle · 合同全生命周期 6 大模块</div>
+        <h2 style="font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:min(5.8vw,10.2vh);line-height:.96;letter-spacing:-.03em">从起草到归档,<span style="font-style:italic">Agent 全程在场</span></h2>
       </div>
 
-      <div class="four-cards" data-anim="up" style="display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--border-subtle)">
-        <div class="fc-col" style="padding:3.4vh 1.4vw 0;display:flex;flex-direction:column;gap:1.6vh;border-right:1px solid var(--border-subtle)">
-          <span class="t-meta">— 01 / DRAFTING</span>
-          <h3 style="font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:min(3vw,5.4vh);line-height:1;letter-spacing:-.025em">智能起草</h3>
-          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(12px,.92vw);line-height:1.55;color:var(--text-secondary);font-weight:300">条款推荐 · 风险条款替换 · 中英双语生成 · 业务输入即出合同</p>
+      <div class="timeline-h" data-anim="up" style="position:relative;display:grid;grid-template-columns:repeat(6,1fr);gap:0;align-items:center;padding:4vh 2vw 0">
+        <span class="tl-h-axis" style="position:absolute;left:5%;right:5%;top:50%;height:1px;background:var(--border-subtle);z-index:0"></span>
+        <div class="tl-h-node" style="position:relative;display:flex;flex-direction:column;align-items:center;gap:1.6vh;z-index:1">
+          <span class="num t-meta">— 01</span>
+          <span class="dot" style="width:14px;height:14px;background:var(--ink)"></span>
+          <span class="lbl" style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(15px,1.3vw);letter-spacing:-.01em">起草</span>
+          <span class="t-meta" style="color:var(--text-helper);font-size:10px">DRAFTING</span>
         </div>
-        <div class="fc-col" style="padding:3.4vh 1.4vw 0;display:flex;flex-direction:column;gap:1.6vh;border-right:1px solid var(--border-subtle)">
-          <span class="t-meta">— 02 / REVIEW</span>
-          <h3 style="font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:min(3vw,5.4vh);line-height:1;letter-spacing:-.025em">审查审批</h3>
-          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(12px,.92vw);line-height:1.55;color:var(--text-secondary);font-weight:300">合规审查 · 交易条款盯防 · 审批路径建议 · 一键生成审查报告</p>
+        <div class="tl-h-node" style="position:relative;display:flex;flex-direction:column;align-items:center;gap:1.6vh;z-index:1">
+          <span class="num t-meta">— 02</span>
+          <span class="dot" style="width:14px;height:14px;background:var(--ink)"></span>
+          <span class="lbl" style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(15px,1.3vw);letter-spacing:-.01em">评审</span>
+          <span class="t-meta" style="color:var(--text-helper);font-size:10px">REVIEW</span>
         </div>
-        <div class="fc-col" style="padding:3.4vh 1.4vw 0;display:flex;flex-direction:column;gap:1.6vh;border-right:1px solid var(--border-subtle)">
-          <span class="t-meta">— 03 / MONITORING</span>
-          <h3 style="font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:min(3vw,5.4vh);line-height:1;letter-spacing:-.025em">履约监控</h3>
-          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(12px,.92vw);line-height:1.55;color:var(--text-secondary);font-weight:300">节点检测 · 异常识别 · 周月报自动生成 · 推送临期提醒</p>
+        <div class="tl-h-node" style="position:relative;display:flex;flex-direction:column;align-items:center;gap:1.6vh;z-index:1">
+          <span class="num t-meta">— 03</span>
+          <span class="dot" style="width:14px;height:14px;background:var(--ink)"></span>
+          <span class="lbl" style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(15px,1.3vw);letter-spacing:-.01em">审批</span>
+          <span class="t-meta" style="color:var(--text-helper);font-size:10px">APPROVAL</span>
         </div>
-        <div class="fc-col" style="padding:3.4vh 1.4vw 0;display:flex;flex-direction:column;gap:1.6vh">
-          <span class="t-meta" style="color:var(--accent);font-weight:600">— 04 / KNOWLEDGE</span>
-          <h3 style="font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:min(3vw,5.4vh);line-height:1;letter-spacing:-.025em;color:var(--accent)">知识中枢</h3>
-          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(12px,.92vw);line-height:1.55;color:var(--text-secondary);font-weight:300">跨合同一致性检查 · 制度问答 · 历史案例检索 · 团队记忆复利</p>
+        <div class="tl-h-node" style="position:relative;display:flex;flex-direction:column;align-items:center;gap:1.6vh;z-index:1">
+          <span class="num t-meta">— 04</span>
+          <span class="dot" style="width:14px;height:14px;background:var(--ink)"></span>
+          <span class="lbl" style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(15px,1.3vw);letter-spacing:-.01em">履约</span>
+          <span class="t-meta" style="color:var(--text-helper);font-size:10px">MONITORING</span>
+        </div>
+        <div class="tl-h-node" style="position:relative;display:flex;flex-direction:column;align-items:center;gap:1.6vh;z-index:1">
+          <span class="num t-meta">— 05</span>
+          <span class="dot" style="width:14px;height:14px;background:var(--ink)"></span>
+          <span class="lbl" style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(15px,1.3vw);letter-spacing:-.01em">数据</span>
+          <span class="t-meta" style="color:var(--text-helper);font-size:10px">INSIGHT</span>
+        </div>
+        <div class="tl-h-node" style="position:relative;display:flex;flex-direction:column;align-items:center;gap:1.6vh;z-index:1">
+          <span class="num t-meta" style="color:var(--accent);font-weight:600">— 06</span>
+          <span class="dot" style="width:14px;height:14px;background:var(--accent)"></span>
+          <span class="lbl" style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(15px,1.3vw);letter-spacing:-.01em;color:var(--accent)">其他</span>
+          <span class="t-meta" style="color:var(--accent);font-size:10px;font-weight:600">SYSTEM</span>
+        </div>
+      </div>
+
+      <div data-anim="foot" style="display:grid;grid-template-columns:repeat(6,1fr);gap:0;border-top:1px solid var(--border-subtle);padding-top:2vh;margin-top:auto">
+        <p style="font-family:var(--sans),var(--sans-zh);font-size:max(11px,.82vw);line-height:1.5;color:var(--text-secondary);font-weight:300;padding-right:1vw">模板推荐<br/>非标抽取<br/>从零起草</p>
+        <p style="font-family:var(--sans),var(--sans-zh);font-size:max(11px,.82vw);line-height:1.5;color:var(--text-secondary);font-weight:300;padding-right:1vw">信息摘要<br/>风险审查<br/>Chat 合同</p>
+        <p style="font-family:var(--sans),var(--sans-zh);font-size:max(11px,.82vw);line-height:1.5;color:var(--text-secondary);font-weight:300;padding-right:1vw">审批摘要<br/>建议生成<br/>过程分析</p>
+        <p style="font-family:var(--sans),var(--sans-zh);font-size:max(11px,.82vw);line-height:1.5;color:var(--text-secondary);font-weight:300;padding-right:1vw">要素抽取<br/>节点监控<br/>闭环留痕</p>
+        <p style="font-family:var(--sans),var(--sans-zh);font-size:max(11px,.82vw);line-height:1.5;color:var(--text-secondary);font-weight:300;padding-right:1vw">自然语言<br/>智能洞察<br/>BI 看板</p>
+        <p style="font-family:var(--sans),var(--sans-zh);font-size:max(11px,.82vw);line-height:1.5;color:var(--text-secondary);font-weight:300">使用引导<br/>问题反馈<br/>运行诊断</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ P8 · S05 Module 起草 概览 ============ -->
+<section class="slide light" data-animate="stack-build" data-layout="S05">
+  <div class="canvas-card">
+    <div class="chrome-min">
+      <div class="l">Module · 01 / Drafting</div>
+      <div class="r">08 / 22</div>
+    </div>
+
+    <div style="flex:1;padding:0;display:grid;grid-template-columns:2fr 9fr;gap:4vw;align-items:start">
+      <div data-anim="head" style="display:flex;flex-direction:column;gap:2.6vh">
+        <div class="t-meta" style="color:var(--accent);font-weight:600">— 01 / DRAFTING</div>
+        <h2 style="font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:min(5.8vw,10.2vh);line-height:.96;letter-spacing:-.035em">合同<br/><span style="font-style:italic">起草</span></h2>
+        <p style="font-family:var(--sans),var(--sans-zh);font-size:max(13px,1.05vw);line-height:1.55;color:var(--text-secondary);font-weight:300;max-width:30ch">让合同从空白页 → 高质量初稿,4 类场景一站式覆盖。</p>
+      </div>
+
+      <div data-anim="up" class="stack-row" style="display:grid;grid-template-rows:repeat(4,1fr);gap:1.6vh">
+        <article class="card-fill sub-card" style="display:grid;grid-template-columns:80px 200px 1fr;gap:2vw;align-items:center;padding:2.4vh 2vw;background:var(--grey-1)">
+          <span style="font-family:var(--sans);font-weight:200;font-size:min(3.2vw,5.6vh);line-height:1;letter-spacing:-.035em;color:var(--accent)">01</span>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(16px,1.35vw);letter-spacing:-.01em">智能模板推荐</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(12px,.92vw);line-height:1.55;color:var(--text-secondary);font-weight:300">智能判断交易类型,自动推荐最匹配的合同模板</p>
+        </article>
+        <article class="card-fill sub-card" style="display:grid;grid-template-columns:80px 200px 1fr;gap:2vw;align-items:center;padding:2.4vh 2vw;background:var(--grey-1)">
+          <span style="font-family:var(--sans);font-weight:200;font-size:min(3.2vw,5.6vh);line-height:1;letter-spacing:-.035em">02</span>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(16px,1.35vw);letter-spacing:-.01em">非标合同信息抽取</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(12px,.92vw);line-height:1.55;color:var(--text-secondary);font-weight:300">自动解析非标合同内容,结构化填入系统字段</p>
+        </article>
+        <article class="card-fill sub-card" style="display:grid;grid-template-columns:80px 200px 1fr;gap:2vw;align-items:center;padding:2.4vh 2vw;background:var(--grey-1)">
+          <span style="font-family:var(--sans);font-weight:200;font-size:min(3.2vw,5.6vh);line-height:1;letter-spacing:-.035em">03</span>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(16px,1.35vw);letter-spacing:-.01em">从零起草高质量初稿</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(12px,.92vw);line-height:1.55;color:var(--text-secondary);font-weight:300">推演关键环节与风险点,生成完整合同框架</p>
+        </article>
+        <article class="card-fill sub-card" style="display:grid;grid-template-columns:80px 200px 1fr;gap:2vw;align-items:center;padding:2.4vh 2vw;background:var(--grey-1)">
+          <span style="font-family:var(--sans);font-weight:200;font-size:min(3.2vw,5.6vh);line-height:1;letter-spacing:-.035em">04</span>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(16px,1.35vw);letter-spacing:-.01em">主动自查</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(12px,.92vw);line-height:1.55;color:var(--text-secondary);font-weight:300">起草完成后从业务角度查错提醒,问题不过夜</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ P9 · S22 Image Hero · 起草·智能模板推荐 ============ -->
+<section class="slide light" data-animate="image-hero" data-layout="S22">
+  <div class="canvas-card" style="padding:0;display:flex;flex-direction:column;overflow:hidden">
+    <div data-anim="img" style="position:relative;flex:0 0 60%;overflow:hidden;background:var(--paper)">
+      <img src="images/09-drafting-template.png" alt="智能模板推荐 UI" loading="eager" data-image-slot="s22-hero-21x9"
+           style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center center">
+      <div class="chrome-min" style="position:absolute;top:0;left:0;right:0;color:var(--text-primary);padding:5.6vh 5vw 0;z-index:2">
+        <div class="l">Drafting · 智能模板推荐</div>
+        <div class="r">09 / 22</div>
+      </div>
+      <div data-anim="title-block" style="position:absolute;left:5vw;top:11vh;background:var(--paper);padding:3.2vh 3.2vw;max-width:42vw;border-left:3px solid var(--accent);z-index:2">
+        <div class="t-meta" style="color:var(--accent);font-weight:600;margin-bottom:1.2vh">— 01 / DRAFTING · SCENARIO 01</div>
+        <div style="font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:min(4.6vw,8vh);line-height:1;letter-spacing:-.035em;color:var(--text-primary)">智能模板<br/>推荐</div>
+      </div>
+    </div>
+    <div data-anim="kpi" class="image-hero-body" style="flex:1;padding:3.6vh 5vw 4.4vh;display:grid;grid-template-rows:auto 1fr;gap:2.4vh">
+      <div style="max-width:64ch;font-family:var(--sans),var(--sans-zh);font-size:max(14px,1.15vw);line-height:1.55;font-weight:300;color:var(--text-primary);letter-spacing:-.005em">
+        企业里往往有好几套模板、好几个版本,业务一看就犯嘀咕。Agent 智能理解业务诉求,基于企业历史合同与模板库,自动推荐最匹配的模板。
+      </div>
+      <div class="image-hero-stats" style="display:grid;grid-template-columns:repeat(3,1fr);gap:4vw;align-items:stretch">
+        <div style="display:flex;flex-direction:column;gap:.8vh">
+          <div style="height:1px;background:var(--ink)"></div>
+          <div class="t-meta">— USER PROBLEM</div>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(15px,1.25vw);line-height:1.25;letter-spacing:-.015em;margin-top:.6vh">这单到底该用哪一个?</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(11px,.85vw);line-height:1.55;color:var(--text-secondary);font-weight:300;margin-top:auto">业务每次起草都要翻模板、问经验,效率低又容易选错。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.8vh">
+          <div style="height:1px;background:var(--ink)"></div>
+          <div class="t-meta">— AGENT DOES</div>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(15px,1.25vw);line-height:1.25;letter-spacing:-.015em;margin-top:.6vh">读懂业务 → 匹配模板</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(11px,.85vw);line-height:1.55;color:var(--text-secondary);font-weight:300;margin-top:auto">自动判断交易类型,基于历史合同与模板库挑出最专业的版本。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.8vh">
+          <div style="height:1px;background:var(--accent)"></div>
+          <div class="t-meta" style="color:var(--accent);font-weight:600">— VALUE</div>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(15px,1.25vw);line-height:1.25;letter-spacing:-.015em;color:var(--accent);margin-top:.6vh">站在最佳实践之上起步</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(11px,.85vw);line-height:1.55;color:var(--text-secondary);font-weight:300;margin-top:auto">不用再翻模板、问经验,合同一开始就站在企业风控经验之上。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ P10 · S05 Module 评审 概览 ============ -->
+<section class="slide light" data-animate="stack-build" data-layout="S05">
+  <div class="canvas-card">
+    <div class="chrome-min">
+      <div class="l">Module · 02 / Review</div>
+      <div class="r">10 / 22</div>
+    </div>
+
+    <div style="flex:1;padding:0;display:grid;grid-template-columns:2fr 9fr;gap:4vw;align-items:start">
+      <div data-anim="head" style="display:flex;flex-direction:column;gap:2.6vh">
+        <div class="t-meta" style="color:var(--accent);font-weight:600">— 02 / REVIEW</div>
+        <h2 style="font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:min(5.8vw,10.2vh);line-height:.96;letter-spacing:-.035em">合同<br/><span style="font-style:italic">评审</span></h2>
+        <p style="font-family:var(--sans),var(--sans-zh);font-size:max(13px,1.05vw);line-height:1.55;color:var(--text-secondary);font-weight:300;max-width:30ch">让评审从「逐页翻」→「智能比对、风险定位」。</p>
+      </div>
+
+      <div data-anim="up" class="stack-row" style="display:grid;grid-template-rows:repeat(4,1fr);gap:1.6vh">
+        <article class="card-fill sub-card" style="display:grid;grid-template-columns:80px 200px 1fr;gap:2vw;align-items:center;padding:2.4vh 2vw;background:var(--grey-1)">
+          <span style="font-family:var(--sans);font-weight:200;font-size:min(3.2vw,5.6vh);line-height:1;letter-spacing:-.035em">01</span>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(16px,1.35vw);letter-spacing:-.01em">智能信息摘要</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(12px,.92vw);line-height:1.55;color:var(--text-secondary);font-weight:300">自动识别关键内容与高风险条款,生成结构化摘要</p>
+        </article>
+        <article class="card-fill sub-card" style="display:grid;grid-template-columns:80px 200px 1fr;gap:2vw;align-items:center;padding:2.4vh 2vw;background:var(--grey-1)">
+          <span style="font-family:var(--sans);font-weight:200;font-size:min(3.2vw,5.6vh);line-height:1;letter-spacing:-.035em;color:var(--accent)">02</span>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(16px,1.35vw);letter-spacing:-.01em">合同风险审查</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(12px,.92vw);line-height:1.55;color:var(--text-secondary);font-weight:300">主动审查合同文本,结合企业知识库标注差异、提示风险</p>
+        </article>
+        <article class="card-fill sub-card" style="display:grid;grid-template-columns:80px 200px 1fr;gap:2vw;align-items:center;padding:2.4vh 2vw;background:var(--grey-1)">
+          <span style="font-family:var(--sans);font-weight:200;font-size:min(3.2vw,5.6vh);line-height:1;letter-spacing:-.035em">03</span>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(16px,1.35vw);letter-spacing:-.01em">Chat 合同</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(12px,.92vw);line-height:1.55;color:var(--text-secondary);font-weight:300">选中合同内容直接对话,生成修改建议并替换原条款</p>
+        </article>
+        <article class="card-fill sub-card" style="display:grid;grid-template-columns:80px 200px 1fr;gap:2vw;align-items:center;padding:2.4vh 2vw;background:var(--grey-1)">
+          <span style="font-family:var(--sans);font-weight:200;font-size:min(3.2vw,5.6vh);line-height:1;letter-spacing:-.035em">04</span>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(16px,1.35vw);letter-spacing:-.01em">智能评审追踪</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(12px,.92vw);line-height:1.55;color:var(--text-secondary);font-weight:300">自动比对新旧版本,标注「已采纳/未采纳/新增风险」</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ P11 · S22 Image Hero · 评审·合同风险审查 ============ -->
+<section class="slide light" data-animate="image-hero" data-layout="S22">
+  <div class="canvas-card" style="padding:0;display:flex;flex-direction:column;overflow:hidden">
+    <div data-anim="img" style="position:relative;flex:0 0 60%;overflow:hidden;background:var(--paper)">
+      <img src="images/11-review-risk.png" alt="合同风险审查 UI" loading="eager" data-image-slot="s22-hero-21x9"
+           style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center center">
+      <div class="chrome-min" style="position:absolute;top:0;left:0;right:0;color:var(--text-primary);padding:5.6vh 5vw 0;z-index:2">
+        <div class="l">Review · 合同风险审查</div>
+        <div class="r">11 / 22</div>
+      </div>
+      <div data-anim="title-block" style="position:absolute;left:5vw;top:11vh;background:var(--paper);padding:3.2vh 3.2vw;max-width:42vw;border-left:3px solid var(--accent);z-index:2">
+        <div class="t-meta" style="color:var(--accent);font-weight:600;margin-bottom:1.2vh">— 02 / REVIEW · SCENARIO 02</div>
+        <div style="font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:min(4.6vw,8vh);line-height:1;letter-spacing:-.035em;color:var(--text-primary)">合同风险<br/>审查</div>
+      </div>
+    </div>
+    <div data-anim="kpi" class="image-hero-body" style="flex:1;padding:3.6vh 5vw 4.4vh;display:grid;grid-template-rows:auto 1fr;gap:2.4vh">
+      <div style="max-width:64ch;font-family:var(--sans),var(--sans-zh);font-size:max(14px,1.15vw);line-height:1.55;font-weight:300;color:var(--text-primary);letter-spacing:-.005em">
+        Agent 主动审查合同文本,结合企业知识库、条款库进行深度判断,自动标注差异、提示风险,并生成可一键批注的审查报告。
+      </div>
+      <div class="image-hero-stats" style="display:grid;grid-template-columns:repeat(3,1fr);gap:4vw;align-items:stretch">
+        <div style="display:flex;flex-direction:column;gap:.8vh">
+          <div style="height:1px;background:var(--ink)"></div>
+          <div class="t-meta">— USER PROBLEM</div>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(15px,1.25vw);line-height:1.25;letter-spacing:-.015em;margin-top:.6vh">发现风险全靠人盯</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(11px,.85vw);line-height:1.55;color:var(--text-secondary);font-weight:300;margin-top:auto">特殊场景、陌生行业容易掉坑,经验难以规模化。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.8vh">
+          <div style="height:1px;background:var(--ink)"></div>
+          <div class="t-meta">— AGENT DOES</div>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(15px,1.25vw);line-height:1.25;letter-spacing:-.015em;margin-top:.6vh">主动审查 → 标注差异</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(11px,.85vw);line-height:1.55;color:var(--text-secondary);font-weight:300;margin-top:auto">结合企业知识库与条款库进行深度判断,标记每一处不妥。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.8vh">
+          <div style="height:1px;background:var(--accent)"></div>
+          <div class="t-meta" style="color:var(--accent);font-weight:600">— VALUE</div>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(15px,1.25vw);line-height:1.25;letter-spacing:-.015em;color:var(--accent);margin-top:.6vh">主动识别潜在风险</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(11px,.85vw);line-height:1.55;color:var(--text-secondary);font-weight:300;margin-top:auto">把法务最资深的经验「规模化复制」到业务第一线。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ P12 · S05 Module 审批 概览 ============ -->
+<section class="slide light" data-animate="stack-build" data-layout="S05">
+  <div class="canvas-card">
+    <div class="chrome-min">
+      <div class="l">Module · 03 / Approval</div>
+      <div class="r">12 / 22</div>
+    </div>
+
+    <div style="flex:1;padding:0;display:grid;grid-template-columns:2fr 9fr;gap:4vw;align-items:start">
+      <div data-anim="head" style="display:flex;flex-direction:column;gap:2.6vh">
+        <div class="t-meta" style="color:var(--accent);font-weight:600">— 03 / APPROVAL</div>
+        <h2 style="font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:min(5.8vw,10.2vh);line-height:.96;letter-spacing:-.035em">合同<br/><span style="font-style:italic">审批</span></h2>
+        <p style="font-family:var(--sans),var(--sans-zh);font-size:max(13px,1.05vw);line-height:1.55;color:var(--text-secondary);font-weight:300;max-width:30ch">让领导快速掌握要点,把判断聚焦在「值得判断」的地方。</p>
+      </div>
+
+      <div data-anim="up" class="stack-row" style="display:grid;grid-template-rows:repeat(3,1fr);gap:2vh">
+        <article class="card-fill sub-card" style="display:grid;grid-template-columns:80px 200px 1fr;gap:2vw;align-items:center;padding:3vh 2vw;background:var(--grey-1)">
+          <span style="font-family:var(--sans);font-weight:200;font-size:min(3.6vw,6.4vh);line-height:1;letter-spacing:-.035em;color:var(--accent)">01</span>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(17px,1.5vw);letter-spacing:-.01em">智能审批摘要</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(12px,.95vw);line-height:1.55;color:var(--text-secondary);font-weight:300">整合合同要素、评审意见、风险点,生成结构化审批摘要</p>
+        </article>
+        <article class="card-fill sub-card" style="display:grid;grid-template-columns:80px 200px 1fr;gap:2vw;align-items:center;padding:3vh 2vw;background:var(--grey-1)">
+          <span style="font-family:var(--sans);font-weight:200;font-size:min(3.6vw,6.4vh);line-height:1;letter-spacing:-.035em">02</span>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(17px,1.5vw);letter-spacing:-.01em">审批建议生成</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(12px,.95vw);line-height:1.55;color:var(--text-secondary);font-weight:300">结合合同与前置意见,生成「通过 / 补说明 / 驳回」建议</p>
+        </article>
+        <article class="card-fill sub-card" style="display:grid;grid-template-columns:80px 200px 1fr;gap:2vw;align-items:center;padding:3vh 2vw;background:var(--grey-1)">
+          <span style="font-family:var(--sans);font-weight:200;font-size:min(3.6vw,6.4vh);line-height:1;letter-spacing:-.035em">03</span>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(17px,1.5vw);letter-spacing:-.01em">审批过程分析</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(12px,.95vw);line-height:1.55;color:var(--text-secondary);font-weight:300">智能追踪每轮提交、退回原因、审批时长,生成分析图表</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ P13 · S22 Image Hero · 审批·智能审批摘要 ============ -->
+<section class="slide light" data-animate="image-hero" data-layout="S22">
+  <div class="canvas-card" style="padding:0;display:flex;flex-direction:column;overflow:hidden">
+    <div data-anim="img" style="position:relative;flex:0 0 60%;overflow:hidden;background:var(--paper)">
+      <img src="images/13-approval-summary.png" alt="智能审批摘要 UI" loading="eager" data-image-slot="s22-hero-21x9"
+           style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center center">
+      <div class="chrome-min" style="position:absolute;top:0;left:0;right:0;color:var(--text-primary);padding:5.6vh 5vw 0;z-index:2">
+        <div class="l">Approval · 智能审批摘要</div>
+        <div class="r">13 / 22</div>
+      </div>
+      <div data-anim="title-block" style="position:absolute;left:5vw;top:11vh;background:var(--paper);padding:3.2vh 3.2vw;max-width:42vw;border-left:3px solid var(--accent);z-index:2">
+        <div class="t-meta" style="color:var(--accent);font-weight:600;margin-bottom:1.2vh">— 03 / APPROVAL · SCENARIO 01</div>
+        <div style="font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:min(4.6vw,8vh);line-height:1;letter-spacing:-.035em;color:var(--text-primary)">智能审批<br/>摘要</div>
+      </div>
+    </div>
+    <div data-anim="kpi" class="image-hero-body" style="flex:1;padding:3.6vh 5vw 4.4vh;display:grid;grid-template-rows:auto 1fr;gap:2.4vh">
+      <div style="max-width:64ch;font-family:var(--sans),var(--sans-zh);font-size:max(14px,1.15vw);line-height:1.55;font-weight:300;color:var(--text-primary);letter-spacing:-.005em">
+        Agent 自动整合合同要素、评审意见、风险点,结合不同审批角色关注点,生成结构化「智能审批摘要」—— 关键内容一眼掌握。
+      </div>
+      <div class="image-hero-stats" style="display:grid;grid-template-columns:repeat(3,1fr);gap:4vw;align-items:stretch">
+        <div style="display:flex;flex-direction:column;gap:.8vh">
+          <div style="height:1px;background:var(--ink)"></div>
+          <div class="t-meta">— USER PROBLEM</div>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(15px,1.25vw);line-height:1.25;letter-spacing:-.015em;margin-top:.6vh">领导没时间逐页翻</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(11px,.85vw);line-height:1.55;color:var(--text-secondary);font-weight:300;margin-top:auto">不同角色关注重点各异,从头看效率低且容易遗漏。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.8vh">
+          <div style="height:1px;background:var(--ink)"></div>
+          <div class="t-meta">— AGENT DOES</div>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(15px,1.25vw);line-height:1.25;letter-spacing:-.015em;margin-top:.6vh">按角色整合 → 结构化输出</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(11px,.85vw);line-height:1.55;color:var(--text-secondary);font-weight:300;margin-top:auto">合同主要信息 + 风险情况 + 评审意见 + 审批建议,一屏到位。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.8vh">
+          <div style="height:1px;background:var(--accent)"></div>
+          <div class="t-meta" style="color:var(--accent);font-weight:600">— VALUE</div>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(15px,1.25vw);line-height:1.25;letter-spacing:-.015em;color:var(--accent);margin-top:.6vh">节省决策时间</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(11px,.85vw);line-height:1.55;color:var(--text-secondary);font-weight:300;margin-top:auto">关键内容一眼掌握,审批效率显著提升。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ P14 · S05 Module 履约 概览 ============ -->
+<section class="slide light" data-animate="stack-build" data-layout="S05">
+  <div class="canvas-card">
+    <div class="chrome-min">
+      <div class="l">Module · 04 / Monitoring</div>
+      <div class="r">14 / 22</div>
+    </div>
+
+    <div style="flex:1;padding:0;display:grid;grid-template-columns:2fr 9fr;gap:4vw;align-items:start">
+      <div data-anim="head" style="display:flex;flex-direction:column;gap:2.6vh">
+        <div class="t-meta" style="color:var(--accent);font-weight:600">— 04 / MONITORING</div>
+        <h2 style="font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:min(5.8vw,10.2vh);line-height:.96;letter-spacing:-.035em">合同<br/><span style="font-style:italic">履约</span></h2>
+        <p style="font-family:var(--sans),var(--sans-zh);font-size:max(13px,1.05vw);line-height:1.55;color:var(--text-secondary);font-weight:300;max-width:30ch">让履约不靠「人记得」,靠系统闭环。</p>
+      </div>
+
+      <div data-anim="up" class="stack-row" style="display:grid;grid-template-rows:repeat(3,1fr);gap:2vh">
+        <article class="card-fill sub-card" style="display:grid;grid-template-columns:80px 200px 1fr;gap:2vw;align-items:center;padding:3vh 2vw;background:var(--grey-1)">
+          <span style="font-family:var(--sans);font-weight:200;font-size:min(3.6vw,6.4vh);line-height:1;letter-spacing:-.035em">01</span>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(17px,1.5vw);letter-spacing:-.01em">要素抽取与计划生成</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(12px,.95vw);line-height:1.55;color:var(--text-secondary);font-weight:300">自动识别履约要素,生成计划并设置节点提醒</p>
+        </article>
+        <article class="card-fill sub-card" style="display:grid;grid-template-columns:80px 200px 1fr;gap:2vw;align-items:center;padding:3vh 2vw;background:var(--grey-1)">
+          <span style="font-family:var(--sans);font-weight:200;font-size:min(3.6vw,6.4vh);line-height:1;letter-spacing:-.035em;color:var(--accent)">02</span>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(17px,1.5vw);letter-spacing:-.01em">智能履约提醒与节点监控</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(12px,.95vw);line-height:1.55;color:var(--text-secondary);font-weight:300">打通业务/财务系统,Agent 识别节点状态并预警异常</p>
+        </article>
+        <article class="card-fill sub-card" style="display:grid;grid-template-columns:80px 200px 1fr;gap:2vw;align-items:center;padding:3vh 2vw;background:var(--grey-1)">
+          <span style="font-family:var(--sans);font-weight:200;font-size:min(3.6vw,6.4vh);line-height:1;letter-spacing:-.035em">03</span>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(17px,1.5vw);letter-spacing:-.01em">智能记录与闭环留痕</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(12px,.95vw);line-height:1.55;color:var(--text-secondary);font-weight:300">实时记录履约过程、归档操作背景与决策依据,可追溯</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ P15 · S22 Image Hero · 履约·节点监控 ============ -->
+<section class="slide light" data-animate="image-hero" data-layout="S22">
+  <div class="canvas-card" style="padding:0;display:flex;flex-direction:column;overflow:hidden">
+    <div data-anim="img" style="position:relative;flex:0 0 60%;overflow:hidden;background:var(--paper)">
+      <img src="images/15-monitoring-nodes.png" alt="智能履约提醒与节点监控 UI" loading="eager" data-image-slot="s22-hero-21x9"
+           style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center center">
+      <div class="chrome-min" style="position:absolute;top:0;left:0;right:0;color:var(--text-primary);padding:5.6vh 5vw 0;z-index:2">
+        <div class="l">Monitoring · 智能履约提醒</div>
+        <div class="r">15 / 22</div>
+      </div>
+      <div data-anim="title-block" style="position:absolute;left:5vw;top:11vh;background:var(--paper);padding:3.2vh 3.2vw;max-width:44vw;border-left:3px solid var(--accent);z-index:2">
+        <div class="t-meta" style="color:var(--accent);font-weight:600;margin-bottom:1.2vh">— 04 / MONITORING · SCENARIO 02</div>
+        <div style="font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:min(4.6vw,8vh);line-height:1;letter-spacing:-.035em;color:var(--text-primary)">智能履约<br/>节点监控</div>
+      </div>
+    </div>
+    <div data-anim="kpi" class="image-hero-body" style="flex:1;padding:3.6vh 5vw 4.4vh;display:grid;grid-template-rows:auto 1fr;gap:2.4vh">
+      <div style="max-width:64ch;font-family:var(--sans),var(--sans-zh);font-size:max(14px,1.15vw);line-height:1.55;font-weight:300;color:var(--text-primary);letter-spacing:-.005em">
+        Agent 打通业务/财务系统实现履约数据同步,自动识别关键节点执行状态,异常情况即时预警 —— 每一个履约动作都可监控、可提醒。
+      </div>
+      <div class="image-hero-stats" style="display:grid;grid-template-columns:repeat(3,1fr);gap:4vw;align-items:stretch">
+        <div style="display:flex;flex-direction:column;gap:.8vh">
+          <div style="height:1px;background:var(--ink)"></div>
+          <div class="t-meta">— USER PROBLEM</div>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(15px,1.25vw);line-height:1.25;letter-spacing:-.015em;margin-top:.6vh">节点一多就掉链子</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(11px,.85vw);line-height:1.55;color:var(--text-secondary);font-weight:300;margin-top:auto">任务分派后容易被遗忘,业务和财务的节奏对不上。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.8vh">
+          <div style="height:1px;background:var(--ink)"></div>
+          <div class="t-meta">— AGENT DOES</div>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(15px,1.25vw);line-height:1.25;letter-spacing:-.015em;margin-top:.6vh">跨系统同步 → 异常即预警</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(11px,.85vw);line-height:1.55;color:var(--text-secondary);font-weight:300;margin-top:auto">关键节点执行状态自动跟踪,延迟/缺失立刻推送到经手人。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.8vh">
+          <div style="height:1px;background:var(--accent)"></div>
+          <div class="t-meta" style="color:var(--accent);font-weight:600">— VALUE</div>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(15px,1.25vw);line-height:1.25;letter-spacing:-.015em;color:var(--accent);margin-top:.6vh">不靠人记得,靠系统闭环</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(11px,.85vw);line-height:1.55;color:var(--text-secondary);font-weight:300;margin-top:auto">每个履约动作都可监控、可提醒、可复盘。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ P16 · S05 Module 数据 概览 ============ -->
+<section class="slide light" data-animate="stack-build" data-layout="S05">
+  <div class="canvas-card">
+    <div class="chrome-min">
+      <div class="l">Module · 05 / Insight</div>
+      <div class="r">16 / 22</div>
+    </div>
+
+    <div style="flex:1;padding:0;display:grid;grid-template-columns:2fr 9fr;gap:4vw;align-items:start">
+      <div data-anim="head" style="display:flex;flex-direction:column;gap:2.6vh">
+        <div class="t-meta" style="color:var(--accent);font-weight:600">— 05 / INSIGHT</div>
+        <h2 style="font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:min(5.8vw,10.2vh);line-height:.96;letter-spacing:-.035em">合同<br/><span style="font-style:italic">数据</span></h2>
+        <p style="font-family:var(--sans),var(--sans-zh);font-size:max(13px,1.05vw);line-height:1.55;color:var(--text-secondary);font-weight:300;max-width:30ch">从「人找数据」到「数据找人」,合同智能体成为分析师。</p>
+      </div>
+
+      <div data-anim="up" class="stack-row" style="display:grid;grid-template-rows:repeat(3,1fr);gap:2vh">
+        <article class="card-fill sub-card" style="display:grid;grid-template-columns:80px 200px 1fr;gap:2vw;align-items:center;padding:3vh 2vw;background:var(--grey-1)">
+          <span style="font-family:var(--sans);font-weight:200;font-size:min(3.6vw,6.4vh);line-height:1;letter-spacing:-.035em">01</span>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(17px,1.5vw);letter-spacing:-.01em">自然语言提问</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(12px,.95vw);line-height:1.55;color:var(--text-secondary);font-weight:300">开口就问、开口就有答案,系统自动解析语义、抓取数据</p>
+        </article>
+        <article class="card-fill sub-card" style="display:grid;grid-template-columns:80px 200px 1fr;gap:2vw;align-items:center;padding:3vh 2vw;background:var(--grey-1)">
+          <span style="font-family:var(--sans);font-weight:200;font-size:min(3.6vw,6.4vh);line-height:1;letter-spacing:-.035em;color:var(--accent)">02</span>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(17px,1.5vw);letter-spacing:-.01em">智能洞察,让数据主动说话</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(12px,.95vw);line-height:1.55;color:var(--text-secondary);font-weight:300">自动识别异常、主动推送风险,跨 ERP/CRM/SRM 归因分析</p>
+        </article>
+        <article class="card-fill sub-card" style="display:grid;grid-template-columns:80px 200px 1fr;gap:2vw;align-items:center;padding:3vh 2vw;background:var(--grey-1)">
+          <span style="font-family:var(--sans);font-weight:200;font-size:min(3.6vw,6.4vh);line-height:1;letter-spacing:-.035em">03</span>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(17px,1.5vw);letter-spacing:-.01em">多维 BI 看板</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(12px,.95vw);line-height:1.55;color:var(--text-secondary);font-weight:300">财务/效率/风险三大维度,一屏看全局,支持多维切片</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ P17 · S22 Image Hero · 数据·智能洞察 ============ -->
+<section class="slide light" data-animate="image-hero" data-layout="S22">
+  <div class="canvas-card" style="padding:0;display:flex;flex-direction:column;overflow:hidden">
+    <div data-anim="img" style="position:relative;flex:0 0 60%;overflow:hidden;background:var(--paper)">
+      <img src="images/17-data-insight.png" alt="智能洞察 UI" loading="eager" data-image-slot="s22-hero-21x9"
+           style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center center">
+      <div class="chrome-min" style="position:absolute;top:0;left:0;right:0;color:var(--text-primary);padding:5.6vh 5vw 0;z-index:2">
+        <div class="l">Insight · 智能洞察</div>
+        <div class="r">17 / 22</div>
+      </div>
+      <div data-anim="title-block" style="position:absolute;left:5vw;top:11vh;background:var(--paper);padding:3.2vh 3.2vw;max-width:44vw;border-left:3px solid var(--accent);z-index:2">
+        <div class="t-meta" style="color:var(--accent);font-weight:600;margin-bottom:1.2vh">— 05 / INSIGHT · SCENARIO 02</div>
+        <div style="font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:min(4.6vw,8vh);line-height:1;letter-spacing:-.035em;color:var(--text-primary)">让数据<br/>主动说话</div>
+      </div>
+    </div>
+    <div data-anim="kpi" class="image-hero-body" style="flex:1;padding:3.6vh 5vw 4.4vh;display:grid;grid-template-rows:auto 1fr;gap:2.4vh">
+      <div style="max-width:64ch;font-family:var(--sans),var(--sans-zh);font-size:max(14px,1.15vw);line-height:1.55;font-weight:300;color:var(--text-primary);letter-spacing:-.005em">
+        Agent 跨接 ERP / CRM / SRM / 财务系统,自动识别异常、主动推送风险、智能归因分析 —— 用自然语言回答业务问题。
+      </div>
+      <div class="image-hero-stats" style="display:grid;grid-template-columns:repeat(3,1fr);gap:4vw;align-items:stretch">
+        <div style="display:flex;flex-direction:column;gap:.8vh">
+          <div style="height:1px;background:var(--ink)"></div>
+          <div class="t-meta">— USER PROBLEM</div>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(15px,1.25vw);line-height:1.25;letter-spacing:-.015em;margin-top:.6vh">数据藏在细节里</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(11px,.85vw);line-height:1.55;color:var(--text-secondary);font-weight:300;margin-top:auto">传统报表只能被动展示,业务问题没人主动预警。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.8vh">
+          <div style="height:1px;background:var(--ink)"></div>
+          <div class="t-meta">— AGENT DOES</div>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(15px,1.25vw);line-height:1.25;letter-spacing:-.015em;margin-top:.6vh">跨系统拉数据 → 归因诊断</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(11px,.85vw);line-height:1.55;color:var(--text-secondary);font-weight:300;margin-top:auto">不只告诉「合同慢」,还告诉「因为什么」「建议怎么做」。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.8vh">
+          <div style="height:1px;background:var(--accent)"></div>
+          <div class="t-meta" style="color:var(--accent);font-weight:600">— VALUE</div>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(15px,1.25vw);line-height:1.25;letter-spacing:-.015em;color:var(--accent);margin-top:.6vh">从看报表 → 诊断业务</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(11px,.85vw);line-height:1.55;color:var(--text-secondary);font-weight:300;margin-top:auto">合同智能体成为你的数据分析师,人人都能用。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ P18 · S05 Module 其他 概览 ============ -->
+<section class="slide light" data-animate="stack-build" data-layout="S05">
+  <div class="canvas-card">
+    <div class="chrome-min">
+      <div class="l">Module · 06 / System</div>
+      <div class="r">18 / 22</div>
+    </div>
+
+    <div style="flex:1;padding:0;display:grid;grid-template-columns:2fr 9fr;gap:4vw;align-items:start">
+      <div data-anim="head" style="display:flex;flex-direction:column;gap:2.6vh">
+        <div class="t-meta" style="color:var(--accent);font-weight:600">— 06 / SYSTEM</div>
+        <h2 style="font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:min(5.8vw,10.2vh);line-height:.96;letter-spacing:-.035em">系统<br/><span style="font-style:italic">支持</span></h2>
+        <p style="font-family:var(--sans),var(--sans-zh);font-size:max(13px,1.05vw);line-height:1.55;color:var(--text-secondary);font-weight:300;max-width:30ch">让系统更易用、问题不积压,运营从「系统维护」升级为「产品运营」。</p>
+      </div>
+
+      <div data-anim="up" class="stack-row" style="display:grid;grid-template-rows:repeat(3,1fr);gap:2vh">
+        <article class="card-fill sub-card" style="display:grid;grid-template-columns:80px 200px 1fr;gap:2vw;align-items:center;padding:3vh 2vw;background:var(--grey-1)">
+          <span style="font-family:var(--sans);font-weight:200;font-size:min(3.6vw,6.4vh);line-height:1;letter-spacing:-.035em;color:var(--accent)">01</span>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(17px,1.5vw);letter-spacing:-.01em">智能引导用户使用系统</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(12px,.95vw);line-height:1.55;color:var(--text-secondary);font-weight:300">结合企业配置自动生成个性化使用指引,一问就知道</p>
+        </article>
+        <article class="card-fill sub-card" style="display:grid;grid-template-columns:80px 200px 1fr;gap:2vw;align-items:center;padding:3vh 2vw;background:var(--grey-1)">
+          <span style="font-family:var(--sans);font-weight:200;font-size:min(3.6vw,6.4vh);line-height:1;letter-spacing:-.035em">02</span>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(17px,1.5vw);letter-spacing:-.01em">问题反馈,对话即上报</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(12px,.95vw);line-height:1.55;color:var(--text-secondary);font-weight:300">用自然语言描述问题,Agent 自动理解分类、创建工单</p>
+        </article>
+        <article class="card-fill sub-card" style="display:grid;grid-template-columns:80px 200px 1fr;gap:2vw;align-items:center;padding:3vh 2vw;background:var(--grey-1)">
+          <span style="font-family:var(--sans);font-weight:200;font-size:min(3.6vw,6.4vh);line-height:1;letter-spacing:-.035em">03</span>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(17px,1.5vw);letter-spacing:-.01em">运行分析与诊断</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(12px,.95vw);line-height:1.55;color:var(--text-secondary);font-weight:300">定期生成系统运行报告,覆盖功能调用、异常与优化建议</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ P19 · S22 Image Hero · 其他·智能引导用户使用系统 ============ -->
+<section class="slide light" data-animate="image-hero" data-layout="S22">
+  <div class="canvas-card" style="padding:0;display:flex;flex-direction:column;overflow:hidden">
+    <div data-anim="img" style="position:relative;flex:0 0 60%;overflow:hidden;background:var(--paper)">
+      <img src="images/19-system-guide.png" alt="智能引导用户使用系统 UI" loading="eager" data-image-slot="s22-hero-21x9"
+           style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center center">
+      <div class="chrome-min" style="position:absolute;top:0;left:0;right:0;color:var(--text-primary);padding:5.6vh 5vw 0;z-index:2">
+        <div class="l">System · 智能引导</div>
+        <div class="r">19 / 22</div>
+      </div>
+      <div data-anim="title-block" style="position:absolute;left:5vw;top:11vh;background:var(--paper);padding:3.2vh 3.2vw;max-width:44vw;border-left:3px solid var(--accent);z-index:2">
+        <div class="t-meta" style="color:var(--accent);font-weight:600;margin-bottom:1.2vh">— 06 / SYSTEM · SCENARIO 01</div>
+        <div style="font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:min(4.6vw,8vh);line-height:1;letter-spacing:-.035em;color:var(--text-primary)">智能引导<br/>使用系统</div>
+      </div>
+    </div>
+    <div data-anim="kpi" class="image-hero-body" style="flex:1;padding:3.6vh 5vw 4.4vh;display:grid;grid-template-rows:auto 1fr;gap:2.4vh">
+      <div style="max-width:64ch;font-family:var(--sans),var(--sans-zh);font-size:max(14px,1.15vw);line-height:1.55;font-weight:300;color:var(--text-primary);letter-spacing:-.005em">
+        Agent 结合企业具体配置和权限,自动生成个性化使用指引,支持自然语言提问,快速定位使用说明 —— 不翻文档、不问人。
+      </div>
+      <div class="image-hero-stats" style="display:grid;grid-template-columns:repeat(3,1fr);gap:4vw;align-items:stretch">
+        <div style="display:flex;flex-direction:column;gap:.8vh">
+          <div style="height:1px;background:var(--ink)"></div>
+          <div class="t-meta">— USER PROBLEM</div>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(15px,1.25vw);line-height:1.25;letter-spacing:-.015em;margin-top:.6vh">"这个怎么用?"</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(11px,.85vw);line-height:1.55;color:var(--text-secondary);font-weight:300;margin-top:auto">系统上线后反复在群里问,打断节奏、增加协作成本。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.8vh">
+          <div style="height:1px;background:var(--ink)"></div>
+          <div class="t-meta">— AGENT DOES</div>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(15px,1.25vw);line-height:1.25;letter-spacing:-.015em;margin-top:.6vh">读取配置 → 即问即答</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(11px,.85vw);line-height:1.55;color:var(--text-secondary);font-weight:300;margin-top:auto">基于当前用户权限和企业规则,生成最相关的操作指引。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.8vh">
+          <div style="height:1px;background:var(--accent)"></div>
+          <div class="t-meta" style="color:var(--accent);font-weight:600">— VALUE</div>
+          <h4 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(15px,1.25vw);line-height:1.25;letter-spacing:-.015em;color:var(--accent);margin-top:.6vh">系统怎么用,一问就知道</h4>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(11px,.85vw);line-height:1.55;color:var(--text-secondary);font-weight:300;margin-top:auto">从「系统维护」升级为「产品运营」。</p>
         </div>
       </div>
     </div>
@@ -1552,7 +2061,7 @@
   <div class="canvas-card">
     <div class="chrome-min">
       <div class="l">Section · Model Gateway</div>
-      <div class="r">08 / 10</div>
+      <div class="r">20 / 22</div>
     </div>
 
     <div style="flex:1;padding:0;display:grid;grid-template-rows:auto 1fr;gap:5vh">
@@ -1607,7 +2116,7 @@
   <div class="canvas-card">
     <div class="chrome-min">
       <div class="l">Section · Data Security</div>
-      <div class="r">09 / 10</div>
+      <div class="r">21 / 22</div>
     </div>
 
     <div style="flex:1;padding:0;display:grid;grid-template-rows:auto 1fr;gap:5vh">
@@ -1670,7 +2179,7 @@
       <div class="half b-accent" style="padding:5.6vh 3.6vw 4.4vh;justify-content:space-between;position:relative;overflow:hidden">
         <canvas class="ascii-bg" aria-hidden="true"></canvas>
         <div class="chrome-min" style="margin-bottom:0;position:relative;z-index:1">
-          <div class="l">10 / 10</div>
+          <div class="l">22 / 22</div>
           <div class="r">CLOSING</div>
         </div>
 
